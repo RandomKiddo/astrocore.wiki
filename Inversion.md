@@ -219,4 +219,4 @@ ___
 
 [Back to Top](#inversions)
 
-<sub>This page was last edited on 09.05.2025</sub>
+<sub>This page was last edited on 09.10.2025</sub>
