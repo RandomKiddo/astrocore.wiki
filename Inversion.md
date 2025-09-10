@@ -1,6 +1,6 @@
 # Inversions
 
-![GitHub License](https://img.shields.io/github/license/RandomKiddo/Inversions)
+![GitHub License](https://img.shields.io/github/license/RandomKiddo/astrocore)
 
 > [!IMPORTANT]
 > The latest update has updated the command-line usage so that `df` only needs to be defined in the function file if using Newton-Raphson inversion or hybrid inversion. Otherwise, the inversion will run as expected without needing `df`. 
