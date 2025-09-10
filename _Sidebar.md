@@ -1,8 +1,6 @@
 # Astrocore
 
-### The Home Page
-
-- [Home](https://github.com/RandomKiddo/astrocore/wiki)
+### [Home](https://github.com/RandomKiddo/astrocore/wiki)
 
 ### Contents
 
