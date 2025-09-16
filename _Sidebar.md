@@ -9,4 +9,4 @@ ___
 ## Contents
 
 - [Inversion](https://github.com/RandomKiddo/astrocore/wiki/Inversion)
-- [Linear Algebra](https://github.com/RandomKiddo/astrocore/wiki/LinearAlgebra)
+- [Linear Algebra](https://github.com/RandomKiddo/astrocore/wiki/Linear-Algebra)
