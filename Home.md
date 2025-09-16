@@ -14,4 +14,4 @@ ___
 
 [Back to Top](#astrocore)
 
-<sub>This page was last edited on 09.10.2025</sub>
+<sub>This page was last edited on `09.10.2025`</sub>
