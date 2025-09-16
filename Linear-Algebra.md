@@ -21,6 +21,8 @@ ___
 
 ## Current Implemented Methods
 
+**LU Decomposition (Doolittle's Method)**:
+
 ___
 
 ## Importing
