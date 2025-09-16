@@ -1,7 +1,5 @@
 # Inversions
 
-![GitHub License](https://img.shields.io/github/license/RandomKiddo/astrocore)
-
 > [!IMPORTANT]
 > The latest update has updated the command-line usage so that `df` only needs to be defined in the function file if using Newton-Raphson inversion or hybrid inversion. Otherwise, the inversion will run as expected without needing `df`. 
 
@@ -16,6 +14,7 @@ ___
   - [Table of Contents](#table-of-contents)
   - [About](#about)
   - [Current Implemented Methods](#current-implemented-methods)
+  - [Importing](#importing)
   - [Command Line Usage](#command-line-usage)
   - [Usage via Module](#usage-via-module)
   - [An Important Note on Creating `f` and `df`](#an-important-note-on-creating-f-and-df)
@@ -91,13 +90,20 @@ ___
 
 ## Importing
 
+Importing the subpackage can be done (if installed through PyPI or equiv.):
+```py
+import astrocore.inversion
+```
+or
+```py
+from astrocore.inversion import *
+```
+
 ___
 
 ## Command Line Usage
 
 Using the command line leverages an `ArgumentParser`. The only required argument is the `.py` file with the required functions.  
-
-
 
 To then use in the command line, you can use any Python installation (Python, Conda, etc.) to run the `inversion.py` file. The below code line may need to be changed depending on the Python instance or the alias for Python (e.g., `python3` instead of `python`).
 ```sh
@@ -157,31 +163,12 @@ ___
 
 ## Usage via Module
 
-Using this code like a module means utilizing the source code on a local storage or accessible cloud storage location.
+Using this code like a module means utilizing the source code in Python itself, after importing the module.
 
-Clone the repository using HTTPS:
-```sh
-git clone https://github.com/RandomKiddo/Inversions.git
-```
-
-or clone the repository using SSH:
-```sh
-git clone git@github.com:RandomKiddo/Inversions.git
-```
-
-You can then move the `inversions.py` file to wherever its needed, or using Python's `sys` module, you can append the location of the file to your path:
+You can define functions and import inversion methods to then use in Python directly.
 ```py
-import sys
-sys.path.insert(0, '/path/to/directory/of/inversions/module/')
-```
+from astrocore.inversion import brent_dekker
 
-Then, in a python file or python shell, the module can be imported by:
-```py
-from inversion import *
-```
-
-and then used:
-```py
 def f(x: float) -> float:
     return (x+3)*(x-1)**2
 
@@ -205,4 +192,4 @@ ___
 
 [Back to Top](#inversions)
 
-<sub>This page was last edited on 09.10.2025</sub>
+<sub>This page was last edited on `09.16.2025`</sub>
