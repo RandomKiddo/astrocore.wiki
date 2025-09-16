@@ -89,29 +89,15 @@ Other parameters (depending on function): <br>
 > If any other integer is given, the default behavior is then 1. <br>
 ___
 
+## Importing
+
+___
+
 ## Command Line Usage
 
 Using the command line leverages an `ArgumentParser`. The only required argument is the `.py` file with the required functions.  
 
 
-
-Using this code via the command line still requires utilizing the source code on a local storage or accessible clodu storage location.
-
-Clone the repository using HTTPS:
-```sh
-git clone https://github.com/RandomKiddo/Inversions.git
-```
-
-or clone the repository using SSH:
-```sh
-git clone git@github.com:RandomKiddo/Inversions.git
-```
-
-You can then move the `inversions.py` file to wherever its needed, or using Python's `sys` module, you can append the location of the file to your path:
-```py
-import sys
-sys.path.insert(0, '/path/to/directory/of/inversions/module/')
-```
 
 To then use in the command line, you can use any Python installation (Python, Conda, etc.) to run the `inversion.py` file. The below code line may need to be changed depending on the Python instance or the alias for Python (e.g., `python3` instead of `python`).
 ```sh
