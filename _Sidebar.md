@@ -2,6 +2,8 @@
 
 ___
 
+[Home](https://github.com/RandomKiddo/astrocore/wiki/)
+
 ___
 
 ## Contents
