@@ -53,9 +53,10 @@ ___
 
 1. [Inversion](https://github.com/RandomKiddo/astrocore/wiki/Inversion/)
 2. [Linear Algebra](https://github.com/RandomKiddo/astrocore/wiki/LinearAlgebra/)
+2. [Monte Carlo](https://github.com/RandomKiddo/astrocore/wiki/MonteCarlo/)
 
 ___
 
 [Back to Top](#astrocore)
 
-<sub>This page was last edited on `09.16.2025`</sub>
+<sub>This page was last edited on `11.14.2025`</sub>
