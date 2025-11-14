@@ -84,6 +84,6 @@ lu_decomposition(mat, n=3)
 ___
 
 
-[Back to Top](#linear-algbera)
+[Back to Top](#linear-algebra)
 
-<sub>This page was last edited on `09.16.2025`</sub>
+<sub>This page was last edited on `11.14.2025`</sub>
